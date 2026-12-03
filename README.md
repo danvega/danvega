@@ -23,9 +23,9 @@ I’m a Husband, Father, [Spring Developer Advocate](https://tanzu.vmware.com/de
 ### 🖥 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Your AI Chatbot Needs a Bouncer](https://www.youtube.com/watch?v=vRv4k2y_XAY)
 - [Spring Boot 4 Crash Course](https://www.youtube.com/watch?v=ABEEqNEGc7w)
 - [Learn What&#39;s New in Spring Boot 4 &lpar;Course Trailer&rpar;](https://www.youtube.com/watch?v=9VqHHlJxpuY)
 - [RestTemplate Is Deprecated. Here&#39;s How to Upgrade Your App &lpar;Spring Boot 4.2&rpar;](https://www.youtube.com/watch?v=gh7i3FKmubk)
 - [Spring AI 2.1 Decision Models: Stop Parsing AI Text](https://www.youtube.com/watch?v=iiwzX-70o9I)
-- [AGENTS.md Is the Ask. Not the Check.](https://www.youtube.com/watch?v=meQlaQiM6jY)
 <!-- YOUTUBE:END -->
