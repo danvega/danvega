@@ -14,11 +14,11 @@ I’m a Husband, Father, [Spring Developer Advocate](https://tanzu.vmware.com/de
 ### 📝 Latest Blog posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Wrap 1.0: What It Really Took to Build a Mac App With AI Agents](https://www.danvega.devhttps://www.danvega.dev/blog/building-wrap-mac-app-with-ai-agents)
-- [How to Pass App Store Review With a Coding Agent](https://www.danvega.devhttps://www.danvega.dev/blog/app-store-review-tips-coding-agent)
-- [I Built a Mac and iPhone Planner With a Built-In MCP Server](https://www.danvega.devhttps://www.danvega.dev/blog/mac-iphone-planner-built-in-mcp-server)
-- [Spring Boot 3 to 4 Migration: Fixing Every Break](https://www.danvega.devhttps://www.danvega.dev/blog/spring-boot-3-to-4-migration)
-- [Spec-Driven Development for Solo Developers: My Plan](https://www.danvega.devhttps://www.danvega.dev/blog/spec-driven-development-solo-developers)<!-- BLOG-POST-LIST:END -->
+- [Build Your First AI Agent Team in Java with Spring AI Agent](https://www.danvega.devhttps://www.danvega.dev/blog/spring-ai-agent-team-java)
+- [Stream Source: Streaming in Java with Virtual Threads](https://www.danvega.devhttps://www.danvega.dev/blog/stream-source-virtual-threads)
+- [Your AI Chatbot Needs a Bouncer: Block Off-Topic Questions in Spring AI](https://www.danvega.devhttps://www.danvega.dev/blog/spring-ai-block-off-topic-questions)
+- [Free Spring Boot 4 Crash Course: Build a Real App](https://www.danvega.devhttps://www.danvega.dev/blog/spring-boot-4-crash-course)
+- [Wrap 1.0: What It Really Took to Build a Mac App With AI Agents](https://www.danvega.devhttps://www.danvega.dev/blog/building-wrap-mac-app-with-ai-agents)<!-- BLOG-POST-LIST:END -->
 
 ### 🖥 Latest YouTube Videos
 
