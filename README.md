@@ -23,9 +23,9 @@ I’m a Husband, Father, [Spring Developer Advocate](https://tanzu.vmware.com/de
 ### 🖥 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [From Chat Memory to Sessions in Spring AI 2.1](https://www.youtube.com/watch?v=q1NpIQLP-uI)
+- [Amazon Ergo + Spring AI   youtube 4k](https://www.youtube.com/watch?v=S3zLNSg8vb0)
 - [Hello, Wrap! &lpar;my AI-first video recorder for MacOS&rpar;](https://www.youtube.com/watch?v=Z6ZdR_uaUw8)
 - [Build Your First AI Agent Team in Java with Spring AI Agent](https://www.youtube.com/watch?v=mpobq_3ITaA)
 - [Stream Source: Streaming in Java with Virtual Threads](https://www.youtube.com/watch?v=UVYkfc7t04E)
-- [Your AI Chatbot Needs a Bouncer](https://www.youtube.com/watch?v=vRv4k2y_XAY)
-- [Spring Boot 4 Crash Course](https://www.youtube.com/watch?v=ABEEqNEGc7w)
 <!-- YOUTUBE:END -->
