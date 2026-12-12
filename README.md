@@ -23,9 +23,9 @@ I’m a Husband, Father, [Spring Developer Advocate](https://tanzu.vmware.com/de
 ### 🖥 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Build a Stateless MCP Server with Spring AI 2.1](https://www.youtube.com/watch?v=af0i5p_dits)
 - [Nano Banana 3: Edit One Part Without Changing the Rest](https://www.youtube.com/watch?v=WP0mTztX9lI)
 - [From Chat Memory to Sessions in Spring AI 2.1](https://www.youtube.com/watch?v=q1NpIQLP-uI)
 - [Amazon Ergo + Spring AI   youtube 4k](https://www.youtube.com/watch?v=S3zLNSg8vb0)
 - [Hello, Wrap! &lpar;my AI-first video recorder for MacOS&rpar;](https://www.youtube.com/watch?v=Z6ZdR_uaUw8)
-- [Build Your First AI Agent Team in Java with Spring AI Agent](https://www.youtube.com/watch?v=mpobq_3ITaA)
 <!-- YOUTUBE:END -->
