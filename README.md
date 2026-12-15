@@ -14,11 +14,11 @@ I’m a Husband, Father, [Spring Developer Advocate](https://tanzu.vmware.com/de
 ### 📝 Latest Blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Nano Banana 3: Edit One Part of an Image Without Changing the Rest](https://www.danvega.devhttps://www.danvega.dev/blog/nano-banana-3-image-layers)
+- [How to Use Amazon Ergo in Spring AI with Amazon Bedrock](https://www.danvega.devhttps://www.danvega.dev/blog/amazon-ergo-spring-ai)
+- [From Chat Memory to Sessions in Spring AI 2.1](https://www.danvega.devhttps://www.danvega.dev/blog/spring-ai-session-memory)
 - [Build Your First AI Agent Team in Java with Spring AI Agent](https://www.danvega.devhttps://www.danvega.dev/blog/spring-ai-agent-team-java)
-- [Stream Source: Streaming in Java with Virtual Threads](https://www.danvega.devhttps://www.danvega.dev/blog/stream-source-virtual-threads)
-- [Your AI Chatbot Needs a Bouncer: Block Off-Topic Questions in Spring AI](https://www.danvega.devhttps://www.danvega.dev/blog/spring-ai-block-off-topic-questions)
-- [Free Spring Boot 4 Crash Course: Build a Real App](https://www.danvega.devhttps://www.danvega.dev/blog/spring-boot-4-crash-course)
-- [Wrap 1.0: What It Really Took to Build a Mac App With AI Agents](https://www.danvega.devhttps://www.danvega.dev/blog/building-wrap-mac-app-with-ai-agents)<!-- BLOG-POST-LIST:END -->
+- [Stream Source: Streaming in Java with Virtual Threads](https://www.danvega.devhttps://www.danvega.dev/blog/stream-source-virtual-threads)<!-- BLOG-POST-LIST:END -->
 
 ### 🖥 Latest YouTube Videos
 
