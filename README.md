@@ -14,11 +14,11 @@ I’m a Husband, Father, [Spring Developer Advocate](https://tanzu.vmware.com/de
 ### 📝 Latest Blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [2026 Year in Review: 100K Subscribers and My First Opening Keynote](https://www.danvega.devhttps://www.danvega.dev/blog/2026-year-in-review)
 - [Is AI Killing the Business of Tech Education?](https://www.danvega.devhttps://www.danvega.dev/blog/is-ai-killing-the-business-of-tech-education)
 - [Nano Banana 3: Edit One Part of an Image Without Changing the Rest](https://www.danvega.devhttps://www.danvega.dev/blog/nano-banana-3-image-layers)
 - [How to Use Amazon Ergo in Spring AI with Amazon Bedrock](https://www.danvega.devhttps://www.danvega.dev/blog/amazon-ergo-spring-ai)
-- [From Chat Memory to Sessions in Spring AI 2.1](https://www.danvega.devhttps://www.danvega.dev/blog/spring-ai-session-memory)
-- [Build Your First AI Agent Team in Java with Spring AI Agent](https://www.danvega.devhttps://www.danvega.dev/blog/spring-ai-agent-team-java)<!-- BLOG-POST-LIST:END -->
+- [From Chat Memory to Sessions in Spring AI 2.1](https://www.danvega.devhttps://www.danvega.dev/blog/spring-ai-session-memory)<!-- BLOG-POST-LIST:END -->
 
 ### 🖥 Latest YouTube Videos
 
